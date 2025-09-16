@@ -1,0 +1,13 @@
+@if (isLoading) {
+    <h2 id="loading">Cargando información...</h2>
+} @else if (!item) {
+    <h2 id="loading">¡Este item no existe! :(</h2>
+} @else {
+    <div id="itemInfo">
+        <h2>{{item.title}}</h2>
+        <h4>{{item.category}}</h4>
+        <p id="price">{{formatMoney(item.price)}}</p>
+        <p id="description">{{item.description}}</p>
+        <img src={{item.image}} alt={{item.title}}>
+    </div>
+}

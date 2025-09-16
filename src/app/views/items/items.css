@@ -1,0 +1,44 @@
+h1 {
+    text-align: center;
+    font-size: 6dvh;
+    margin-top: 12dvh;
+}
+
+p {
+    text-align: center;
+    margin-top: 10dvh;
+    margin-left: 25dvh;
+    margin-right: 25dvh;
+    font-size: 2dvi;
+}
+
+div {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 10dvh;
+    gap: 2.5dvh;
+    margin-bottom: 2dvh;
+}
+
+app-item {
+    font-size: 1dvi;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid rgb(126, 28, 28);
+    background-color: rgb(126, 28, 28);
+    width: 85dvh;
+    height: 25dvh;
+    text-align: center;
+    border-radius: 5px;
+    justify-content: space-between;
+    transition: all 0.5s;
+    user-select: none;
+}
+
+app-item:hover {
+    cursor: pointer;
+    background-color: rgb(194, 33, 33);
+    border-color: rgb(194, 33, 33);
+    scale: 1.05;
+}

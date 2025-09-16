@@ -1,0 +1,31 @@
+<div id="contactHeader">
+  <h1>¿Estás interesado en adquirir algún producto o tenés alguna duda?</h1>
+  <h2>¡Contactate con nosotros!</h2>
+</div>
+
+
+<form [formGroup]="contactForm" (submit)="onSubmit()">
+  <div class="form-row">
+    <div class="field">
+      <label for="name">Nombre</label>
+      <input id="name" type="text" formControlName="name">
+      @if (contactForm.get("name")?.invalid && contactForm.get("name")?.touched && this.submitted) {
+        <small>El nombre debe tener, por lo menos, 4 caracteres</small>
+      }
+    </div>
+    <div class="field">
+      <label for="email">Email</label>
+      <input id="email" type="email" formControlName="email">
+      @if (contactForm.get("email")?.invalid && contactForm.get("email")?.touched && this.submitted) {
+        <small>El email es inválido</small>
+      }
+    </div>
+  </div>
+
+  <div class="field full">
+    <label for="info">Información adicional</label>
+    <textarea id="info" formControlName="message"></textarea>
+  </div>
+
+  <button>¡Enviar!</button>
+</form>

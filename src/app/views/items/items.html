@@ -1,0 +1,14 @@
+<h1>Productos</h1>
+<p>Consulte nuestro listado de productos disponibles aquí</p>
+
+<div>
+    @if (loading) {
+        <h2>Cargando productos...</h2>
+    } @else {
+        @for (item of items; track item.id) {
+            <app-item [routerLink]="['/itemDetails', item.id]" [title]="item.title" [category]="item.category" [price]="item.price"/>
+        } @empty {
+            <h2>Aún no tenemos productos a la venta :(</h2>
+        }
+    }
+</div>

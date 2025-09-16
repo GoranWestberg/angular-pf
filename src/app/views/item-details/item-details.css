@@ -1,0 +1,57 @@
+h2 {
+    color: yellow;
+    text-align: center;
+    font-size: 3dvw;
+    margin-bottom: 0;
+}
+
+h4 {
+    text-align: center;
+    font-size: 2dvw;
+}
+
+p {
+    text-align: center;
+}
+
+#itemInfo {
+    display: flex;
+    flex-direction: column;
+    margin-top: 5dvh;
+}
+
+img {
+    max-width: 20dvw;
+    max-height: 25dvh;
+    transition: all 0.25s;
+    align-self: center;
+}
+
+img:hover {
+    scale: 1.1;
+}
+
+#price {
+    color: rgb(11, 161, 11);
+    font-weight: bold;
+    font-size: 2dvw;
+    margin-top: 0;
+    margin-bottom: 5dvh;
+}
+
+#description {
+    font-size: 1.5dvw;
+    margin-left: 2dvw;
+    margin-right: 2dvw;
+    margin-top: 0;
+}
+
+#loading {
+  display: flex;
+  justify-content: center; /* centra horizontal */
+  align-items: center;     /* centra vertical */
+  height: 100dvh;          /* ocupa toda la altura visible */
+  color: white;
+  font-size: 2dvw;
+  margin: 0;
+}

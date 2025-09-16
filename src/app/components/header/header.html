@@ -1,0 +1,7 @@
+<header>
+    @for (route of navRoutes; track route.path) {
+    <button [routerLink]="route.path">
+          {{ route.title }}
+      </button>
+    }
+</header>
